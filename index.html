@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="title">Extensions List</h1>
+        <div class="theme-toggle">
+          <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+            <img src="./assets/images/icon-sun.svg" alt="Light theme" class="theme-icon light-icon">
+            <img src="./assets/images/icon-moon.svg" alt="Dark theme" class="theme-icon dark-icon">
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Filters -->
+    <div class="filters">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="inactive">Inactive</button>
+      </div>
+    </div>
+
+    <!-- Extensions List -->
+    <main class="extensions-container">
+      <div class="extensions-list" id="extensionsList">
+        <!-- Extensions will be dynamically loaded here -->
+      </div>
+    </main>
+  </div>
+<div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Nicolas</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
